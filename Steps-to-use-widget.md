@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+```<!DOCTYPE html>
 <html>
 <head>
     <title>GMI Widget</title>
@@ -18,4 +18,4 @@
     <div id='gmi-registration-widget' data-widgetid='6ce22786358f0ac6e36b72dec572291a' data-formid='1'></div>
     <div id='gmi-registration-widget' data-widgetid='6ce22786358f0ac6e36b72dec572291a' data-formid='2'></div>  
 </body>
-</html>`
+</html>```
